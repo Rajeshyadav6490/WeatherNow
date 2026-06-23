@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WeatherNow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>WeatherNow</h1>
+      <p class="tagline">Real-time weather at your fingertips</p>
+    </header>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="card" id="weatherCard" style="display:none;">
+      <div class="city-name" id="cityName"></div>
+      <div class="temp" id="temp"></div>
+      <div class="desc" id="desc"></div>
+      <div class="details">
+        <div class="detail-item">
+          <span class="label">Humidity</span>
+          <span class="value" id="humidity"></span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Wind</span>
+          <span class="value" id="wind"></span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Feels Like</span>
+          <span class="value" id="feelsLike"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="error" id="error" style="display:none;">
+      City not found. Please try again.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
